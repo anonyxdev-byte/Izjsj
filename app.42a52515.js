@@ -1,0 +1,1 @@
+try{if(!JSON.parse(localStorage.getItem("ay_prefs_v1")||"{}").reduce && !location.search && (!location.hash || location.hash==="#accueil") && !matchMedia("(prefers-reduced-motion: reduce)").matches && !sessionStorage.getItem("ay-welcome-3")){document.documentElement.classList.add("brand-opening");sessionStorage.setItem("ay-welcome-3","1")}}catch{}

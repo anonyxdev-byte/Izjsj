@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: afrika-yeelen
+    runtime: static
+    buildCommand: node build.mjs
+    staticPublishPath: dist
+    envVars:
+      - key: SASPAY_KEY
+        sync: false
